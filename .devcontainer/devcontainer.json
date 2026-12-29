@@ -1,8 +1,0 @@
-{
-  "name": "pktoy-cycle",
-  "image": "mcr.microsoft.com/devcontainers/rust:2.1-trixie",
-  "features": {
-    "ghcr.io/devcontainers/features/node:1": { "version": "24.14.1" }
-  },
-  "postCreateCommand": "rustup toolchain install && cargo install wasm-pack --version 0.15.2 --locked && npm ci && npx playwright install --with-deps chromium"
-}
